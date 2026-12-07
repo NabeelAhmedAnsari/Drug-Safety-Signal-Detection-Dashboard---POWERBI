@@ -12,7 +12,7 @@ The FDA's FAERS database holds voluntary reports of medicine problems. The raw f
 ## Dashboard pages
 About, Overview, Drug Explorer, Signal Detection, Patient Profile, GLP-1 Case Study, Data Quality.
 
-![Overview](images/overview.png)
+![Overview](images/)
 
 ## Method
 1. **Clean (Python, pandas):** merged DEMO, DRUG, REAC, OUTC and INDI files; kept primary suspect drugs; standardised drug names and ages.
